@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlanketRun</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>BlanketRun</h1>
+        <p>Winter Donation Management Platform</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#inventory">Inventory</a>
+        <a href="#requests">Requests</a>
+        <a href="#deliveries">Deliveries</a>
+    </nav>
+
+    <!-- Dashboard -->
+    <main id="dashboard">
+        <h2>Dashboard</h2>
+
+        <div class="stats">
+
+            <div class="card">
+                <h3>Available Blankets</h3>
+                <p id="blanketCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Available Jackets</h3>
+                <p id="jacketCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Shelter Requests</h3>
+                <p id="requestCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Active Volunteers</h3>
+                <p id="volunteerCount">0</p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Inventory Management -->
+    <section id="inventory">
+
+        <h2>Inventory Management</h2>
+
+        <form id="donationForm">
+
+            <label for="centre">Collection Centre</label>
+            <input type="text" id="centre" required>
+
+            <label for="item">Item Type</label>
+            <select id="item">
+                <option value="Blanket">Blanket</option>
+                <option value="Jacket">Jacket</option>
+            </select>
+
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" min="1" required>
+
+            <button type="submit">Add Donation</button>
+
+        </form>
+
+        <h3>Available Inventory</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Collection Centre</th>
+                    <th>Item Type</th>
+                    <th>Quantity</th>
+                </tr>
+            </thead>
+
+            <tbody id="inventoryTable">
+            </tbody>
+        </table>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>BlanketRun | Winter Hacks 2026</p>
+    </footer>
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
